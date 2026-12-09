@@ -6,6 +6,7 @@ Full-stack developer from Spain. I've been programming and building since 2020
 
 - [**Viaondo**](https://viaondo.com): branded, offline-ready trip app for small travel agencies
 - [**CitedIn**](https://citedin.io): tracks whether ChatGPT, Gemini, Perplexity and Google AI recommend your business, and prepares the fixes
+- [**CountySignals**](https://countysignals.com): daily US B2B leads from official public records (new contractor licenses, WA GL insurance X-dates, pre-opening restaurants)
 - [**Pulse**](https://github.com/pablobravo44/pulse-analytics-cloudflare): open-source, cookieless web analytics, uptime and an MCP server on a single Cloudflare Worker
 - [**Cartelera Valladolid**](https://carteleravalladolid.com): fast showtimes for every cinema in Valladolid
 
